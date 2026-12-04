@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:30:31+05:30",
+ "updated": "2026-12-04T19:30:17+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -35,6 +35,43 @@
    "gap": false,
    "stop": 1117.4000244140625,
    "target": 1136.9000244140625
+  },
+  {
+   "symbol": "AXISBANK",
+   "kind": "EXIT / SELL",
+   "price": 1443.0,
+   "bar": "2026-12-04 15:15:00+05:30",
+   "gap": false
+  },
+  {
+   "symbol": "HDFCBANK",
+   "kind": "EXIT / SELL",
+   "price": 862.0999755859375,
+   "bar": "2026-12-04 15:15:00+05:30",
+   "gap": false
+  },
+  {
+   "symbol": "RELIANCE",
+   "kind": "BUY pullback",
+   "price": 1341.5999755859375,
+   "bar": "2026-12-04 15:15:00+05:30",
+   "gap": false,
+   "stop": 1336.5,
+   "target": 1351.7999267578125
+  },
+  {
+   "symbol": "LT",
+   "kind": "EXIT / SELL",
+   "price": 4110.7001953125,
+   "bar": "2026-12-04 15:15:00+05:30",
+   "gap": false
+  },
+  {
+   "symbol": "ADANIENT",
+   "kind": "EXIT / SELL",
+   "price": 2612.89990234375,
+   "bar": "2026-12-04 15:15:00+05:30",
+   "gap": true
   }
  ]
 }
