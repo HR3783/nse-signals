@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:00:09+05:30",
+ "updated": "2026-12-04T10:30:31+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -17,5 +17,24 @@
   "SUNPHARMA",
   "ADANIENT"
  ],
- "signals": []
+ "signals": [
+  {
+   "symbol": "HDFCBANK",
+   "kind": "BUY pullback",
+   "price": 859.0,
+   "bar": "2026-12-04 10:15:00+05:30",
+   "gap": false,
+   "stop": 856.5999755859375,
+   "target": 863.800048828125
+  },
+  {
+   "symbol": "SBIN",
+   "kind": "BUY pullback",
+   "price": 1123.9000244140625,
+   "bar": "2026-12-04 10:15:00+05:30",
+   "gap": false,
+   "stop": 1117.4000244140625,
+   "target": 1136.9000244140625
+  }
+ ]
 }
