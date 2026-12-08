@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:15:48+05:30",
+ "updated": "2026-12-08T20:43:35+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -19,13 +19,18 @@
  ],
  "signals": [
   {
-   "symbol": "RELIANCE",
-   "kind": "BUY pullback",
-   "price": 1333.300048828125,
-   "bar": "2026-12-07 15:15:00+05:30",
-   "gap": false,
-   "stop": 1331.699951171875,
-   "target": 1336.500244140625
+   "symbol": "MAXHEALTH",
+   "kind": "EXIT / SELL",
+   "price": 1070.0,
+   "bar": "2026-12-08 15:15:00+05:30",
+   "gap": false
+  },
+  {
+   "symbol": "TCS",
+   "kind": "EXIT / SELL",
+   "price": 2673.0,
+   "bar": "2026-12-08 15:15:00+05:30",
+   "gap": false
   }
  ]
 }
