@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:37:45+05:30",
+ "updated": "2026-12-17T16:19:05+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -17,5 +17,24 @@
   "SUNPHARMA",
   "ADANIENT"
  ],
- "signals": []
+ "signals": [
+  {
+   "symbol": "HDFCBANK",
+   "kind": "BUY pullback",
+   "price": 876.2000122070312,
+   "bar": "2026-12-17 15:15:00+05:30",
+   "gap": false,
+   "stop": 872.4500122070312,
+   "target": 883.7000122070312
+  },
+  {
+   "symbol": "ICICIBANK",
+   "kind": "BUY pullback",
+   "price": 1660.0,
+   "bar": "2026-12-17 15:15:00+05:30",
+   "gap": false,
+   "stop": 1651.699951171875,
+   "target": 1676.60009765625
+  }
+ ]
 }
