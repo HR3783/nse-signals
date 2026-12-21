@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:56:58+05:30",
+ "updated": "2026-12-21T17:04:02+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -17,58 +17,5 @@
   "SUNPHARMA",
   "ADANIENT"
  ],
- "signals": [
-  {
-   "symbol": "ULTRACEMCO",
-   "kind": "BUY breakout",
-   "price": 12044.0,
-   "bar": "2026-12-18 15:15:00+05:30",
-   "gap": false,
-   "stop": 11920.0,
-   "target": 12292.0
-  },
-  {
-   "symbol": "ICICIBANK",
-   "kind": "EXIT / SELL",
-   "price": 1642.5,
-   "bar": "2026-12-18 15:15:00+05:30",
-   "gap": false
-  },
-  {
-   "symbol": "TCS",
-   "kind": "BUY pullback",
-   "price": 2511.0,
-   "bar": "2026-12-18 15:15:00+05:30",
-   "gap": false,
-   "stop": 2504.89990234375,
-   "target": 2523.2001953125
-  },
-  {
-   "symbol": "INFY",
-   "kind": "BUY breakout",
-   "price": 1106.9000244140625,
-   "bar": "2026-12-18 15:15:00+05:30",
-   "gap": false,
-   "stop": 1088.199951171875,
-   "target": 1144.3001708984375
-  },
-  {
-   "symbol": "INFY",
-   "kind": "BUY pullback",
-   "price": 1106.9000244140625,
-   "bar": "2026-12-18 15:15:00+05:30",
-   "gap": false,
-   "stop": 1103.0,
-   "target": 1114.7000732421875
-  },
-  {
-   "symbol": "BAJFINANCE",
-   "kind": "BUY breakout",
-   "price": 1087.0,
-   "bar": "2026-12-18 15:15:00+05:30",
-   "gap": false,
-   "stop": 1069.300048828125,
-   "target": 1122.39990234375
-  }
- ]
+ "signals": []
 }
