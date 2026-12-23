@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:33:19+05:30",
+ "updated": "2026-12-23T16:43:33+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -17,5 +17,51 @@
   "SUNPHARMA",
   "ADANIENT"
  ],
- "signals": []
+ "signals": [
+  {
+   "symbol": "ULTRACEMCO",
+   "kind": "BUY pullback",
+   "price": 11867.0,
+   "bar": "2026-12-23 15:15:00+05:30",
+   "gap": false,
+   "stop": 11820.0,
+   "target": 11961.0
+  },
+  {
+   "symbol": "HDFCBANK",
+   "kind": "BUY pullback",
+   "price": 862.5,
+   "bar": "2026-12-23 15:15:00+05:30",
+   "gap": false,
+   "stop": 862.4000244140625,
+   "target": 862.699951171875
+  },
+  {
+   "symbol": "SBIN",
+   "kind": "BUY pullback",
+   "price": 1086.9000244140625,
+   "bar": "2026-12-23 15:15:00+05:30",
+   "gap": false,
+   "stop": 1083.300048828125,
+   "target": 1094.0999755859375
+  },
+  {
+   "symbol": "LT",
+   "kind": "BUY breakout",
+   "price": 4267.0,
+   "bar": "2026-12-23 15:15:00+05:30",
+   "gap": false,
+   "stop": 4245.0,
+   "target": 4311.0
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "kind": "BUY pullback",
+   "price": 1081.800048828125,
+   "bar": "2026-12-23 15:15:00+05:30",
+   "gap": false,
+   "stop": 1079.5999755859375,
+   "target": 1086.2001953125
+  }
+ ]
 }
