@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:42:55+05:30",
+ "updated": "2026-12-25T16:51:49+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -17,27 +17,5 @@
   "SUNPHARMA",
   "ADANIENT"
  ],
- "signals": [
-  {
-   "symbol": "AXISBANK",
-   "kind": "EXIT / SELL",
-   "price": 1391.0999755859375,
-   "bar": "2026-12-24 15:15:00+05:30",
-   "gap": false
-  },
-  {
-   "symbol": "HDFCBANK",
-   "kind": "EXIT / SELL",
-   "price": 857.4000244140625,
-   "bar": "2026-12-24 15:15:00+05:30",
-   "gap": false
-  },
-  {
-   "symbol": "ICICIBANK",
-   "kind": "EXIT / SELL",
-   "price": 1630.0,
-   "bar": "2026-12-24 15:15:00+05:30",
-   "gap": false
-  }
- ]
+ "signals": []
 }
