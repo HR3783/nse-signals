@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:51:49+05:30",
+ "updated": "2026-12-28T18:21:23+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -17,5 +17,24 @@
   "SUNPHARMA",
   "ADANIENT"
  ],
- "signals": []
+ "signals": [
+  {
+   "symbol": "ULTRACEMCO",
+   "kind": "BUY breakout",
+   "price": 11789.0,
+   "bar": "2026-12-28 15:15:00+05:30",
+   "gap": false,
+   "stop": 11710.0,
+   "target": 11947.0
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "kind": "BUY pullback",
+   "price": 11789.0,
+   "bar": "2026-12-28 15:15:00+05:30",
+   "gap": false,
+   "stop": 11728.0,
+   "target": 11911.0
+  }
+ ]
 }
