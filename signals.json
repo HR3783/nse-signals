@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:06:35+05:30",
+ "updated": "2026-12-31T17:27:57+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -17,47 +17,5 @@
   "SUNPHARMA",
   "ADANIENT"
  ],
- "signals": [
-  {
-   "symbol": "APOLLOHOSP",
-   "kind": "EXIT / SELL",
-   "price": 9499.5,
-   "bar": "2026-12-30 15:15:00+05:30",
-   "gap": false
-  },
-  {
-   "symbol": "RELIANCE",
-   "kind": "BUY pullback",
-   "price": 1224.9000244140625,
-   "bar": "2026-12-30 15:15:00+05:30",
-   "gap": false,
-   "stop": 1206.800048828125,
-   "target": 1261.0999755859375
-  },
-  {
-   "symbol": "BAJFINANCE",
-   "kind": "EXIT / SELL",
-   "price": 1081.5,
-   "bar": "2026-12-30 15:15:00+05:30",
-   "gap": false
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "kind": "BUY breakout",
-   "price": 2167.0,
-   "bar": "2026-12-30 15:15:00+05:30",
-   "gap": false,
-   "stop": 2144.89990234375,
-   "target": 2211.2001953125
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "kind": "BUY pullback",
-   "price": 2167.0,
-   "bar": "2026-12-30 15:15:00+05:30",
-   "gap": false,
-   "stop": 2155.89990234375,
-   "target": 2189.2001953125
-  }
- ]
+ "signals": []
 }
