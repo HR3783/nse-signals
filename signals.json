@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:27:57+05:30",
+ "updated": "2027-01-01T17:44:34+05:30",
  "watchlist": [
   "APOLLOHOSP",
   "MAXHEALTH",
@@ -17,5 +17,27 @@
   "SUNPHARMA",
   "ADANIENT"
  ],
- "signals": []
+ "signals": [
+  {
+   "symbol": "ULTRACEMCO",
+   "kind": "EXIT / SELL",
+   "price": 11526.0,
+   "bar": "2027-01-01 15:15:00+05:30",
+   "gap": false
+  },
+  {
+   "symbol": "HDFCBANK",
+   "kind": "EXIT / SELL",
+   "price": 842.5499877929688,
+   "bar": "2027-01-01 15:15:00+05:30",
+   "gap": false
+  },
+  {
+   "symbol": "LT",
+   "kind": "EXIT / SELL",
+   "price": 4205.60009765625,
+   "bar": "2027-01-01 15:15:00+05:30",
+   "gap": false
+  }
+ ]
 }
